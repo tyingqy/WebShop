@@ -1,0 +1,21 @@
+spring:
+  output:
+    ansi:
+      enabled: always
+  # 数据库配置
+  datasource:
+    driver-class-name:
+    url:
+    username:
+    password:
+logging:
+  file:
+    path: ./logs
+
+#配置mybatis
+mybatis:
+  mapper-locations: classpath:/mapper/*.xml
+  type-aliases-package: org.example.webshop.model #别名的配置
+  configuration:
+    map-underscore-to-camel-case: true #字段映射
+    log-impl: #日志输出

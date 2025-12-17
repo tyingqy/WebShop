@@ -1,0 +1,33 @@
+2025-12-17T16:18:55.643+08:00  INFO 11620 --- [restartedMain] org.example.webshop.WebShopApplication   : Starting WebShopApplication using Java 21.0.5 with PID 11620 (C:\Users\19446\Desktop\work\JobHunt\TengLingTest\WebShop\target\classes started by 19446 in C:\Users\19446\Desktop\work\JobHunt\TengLingTest\WebShop)
+2025-12-17T16:18:55.645+08:00  INFO 11620 --- [restartedMain] org.example.webshop.WebShopApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-17T16:18:55.676+08:00  INFO 11620 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-17T16:18:55.677+08:00  INFO 11620 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-17T16:18:56.045+08:00  WARN 11620 --- [restartedMain] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[org.example.webshop]' package. Please check your configuration.
+2025-12-17T16:18:56.253+08:00  INFO 11620 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-17T16:18:56.264+08:00  INFO 11620 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-17T16:18:56.264+08:00  INFO 11620 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-17T16:18:56.290+08:00  INFO 11620 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 613 ms
+2025-12-17T16:18:56.488+08:00  WARN 11620 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSource' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourceConfiguration$Hikari.class]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception with message: Failed to determine a suitable driver class
+2025-12-17T16:18:56.490+08:00  INFO 11620 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-12-17T16:18:56.501+08:00  INFO 11620 --- [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17T16:18:56.512+08:00 ERROR 11620 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+
+Reason: Failed to determine a suitable driver class
+
+
+Action:
+
+Consider the following:
+	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
+	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
+
