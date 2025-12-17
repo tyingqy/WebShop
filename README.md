@@ -14,7 +14,7 @@
 - springboot4.0.0
 - jdk21
 - mysql
-- mybatis
+- mybatis4.0.0
 
 ## 分支规范
 
